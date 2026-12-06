@@ -1,0 +1,132 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+@import "@fontsource/racing-sans-one/400.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: 'Inter Variable', sans-serif;
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+
+    --color-header: var(--header);
+    --color-header-foreground: var(--header-foreground);
+    --color-footer: var(--footer);
+    --color-footer-foreground: var(--footer-foreground);
+    --color-heading: var(--heading);
+    --color-cream: var(--cream);
+    --color-dark-brown: var(--dark-brown);
+    --color-off-white: var(--off-white);
+
+    --font-brand: var(--font-company);
+}
+
+
+:root {
+    /* Shared palette: keep the existing brand colors in one place. */
+    --off-white: oklch(0.97928 0.00695 88.64194);
+    --dark-brown: oklch(0.31546 0.03658 57.33708);
+    --cream: oklch(0.92277 0.02681 80.24689);
+
+    --background: var(--off-white);
+    --foreground: var(--dark-brown);
+
+    --primary: var(--dark-brown);
+    --primary-foreground: var(--cream);
+
+    --header: oklch(0.68000 0.02855 82.33568);
+    --header-foreground: var(--dark-brown);
+    --footer: var(--cream);
+    --footer-foreground: var(--dark-brown);
+
+    --heading: oklch(0.65038 0.02855 82.33568);
+
+    /* Semantic colors used by the shared UI components. */
+    --card: var(--cream);
+    --card-foreground: var(--dark-brown);
+    --popover: var(--off-white);
+    --popover-foreground: var(--dark-brown);
+    --secondary: var(--cream);
+    --secondary-foreground: var(--dark-brown);
+    --muted: var(--cream);
+    --muted-foreground: var(--dark-brown);
+    --accent: var(--cream);
+    --accent-foreground: var(--dark-brown);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: var(--header);
+    --input: var(--dark-brown);
+    --ring: #005025;
+    --radius: 0.625rem;
+
+    --chart-1: var(--dark-brown);
+    --chart-2: var(--heading);
+    --chart-3: var(--header);
+    --chart-4: var(--cream);
+    --chart-5: var(--off-white);
+    --sidebar: var(--cream);
+    --sidebar-foreground: var(--dark-brown);
+    --sidebar-primary: var(--primary);
+    --sidebar-primary-foreground: var(--primary-foreground);
+    --sidebar-accent: var(--off-white);
+    --sidebar-accent-foreground: var(--dark-brown);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--ring);
+
+    --font-company: "Racing Sans One", sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring;
+    }
+  /* One opaque keyboard-focus indicator for links, buttons and form controls. */
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 3px;
+  }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+}
