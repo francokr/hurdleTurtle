@@ -26,7 +26,7 @@ const groups = [
             { path: "/about", title: "About", description: "Company and brand information — placeholder." },
             { path: "/contact", title: "Contact", description: "Contact information — placeholder." },
             { path: "/impressum", title: "Legal Notice", description: "Website operator details — placeholder." },
-            { path: "/credits", title: "Media Credits", description: "Media copyright notices and licenses — placeholder." },
+            { path: "/credits", title: "Media Credits", description: "Media copyright notices and licenses." },
             { path: "/privacy", title: "Privacy Policy", description: "Privacy information — placeholder." },
             { path: "/accessibility", title: "Accessibility Statement", description: "Read our accessibility statement." }
         ],
